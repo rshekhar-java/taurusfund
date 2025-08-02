@@ -1,0 +1,71 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+bower_components/
+.target/
+build/
+dist/
+.out/
+.gradle/
+.vscode/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.swp
+
+# Compiled source
+*.class
+*.jar
+*.war
+*.ear
+
+# Java build
+target/
+out/
+bin/
+
+# Spring Boot
+*.pid
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+*.iws
+*.ipr
+*.bak
+*.tmp
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Logs and temp
+*.log
+*.tmp
+temp/
+
+# Backend-specific
+.mvn/
+.settings/
+*.db
+
+# Git
+.gitignore
